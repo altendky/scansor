@@ -2299,103 +2299,103 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@dnd-kit/abstract",
       "group": "ui",
-      "integrity": "sha512-KZQ2vftkO9BHupVzlUqB5d7JETL7ITlvslx3hrj4aObwjliAzuzV/n5wCpQllNd0Hxvg7FaQtLekJ8dplqKwbA==",
+      "integrity": "sha512-5lrYqX/AI86jI2xoSdWET2fmGNkOpS7h59fRNSE8QxL4r1b0dFHkDpvgOZSY1hz66haBJHr/2QClWcGhdy8euA==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1075,
-          "path": "notices/ui-notices/@dnd-kit/abstract/0.5.3/LICENSE",
+          "path": "notices/ui-notices/@dnd-kit/abstract/0.5.4/LICENSE",
           "sha256": "537607e3f1533ad2c5b12978967f5ab27f34ffb7e626e321017a7ccca6cc24ff"
         }
       ],
-      "url": "https://registry.npmjs.org/@dnd-kit/abstract/-/abstract-0.5.3.tgz",
-      "version": "0.5.3"
+      "url": "https://registry.npmjs.org/@dnd-kit/abstract/-/abstract-0.5.4.tgz",
+      "version": "0.5.4"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@dnd-kit/collision",
       "group": "ui",
-      "integrity": "sha512-DBo8czkI72xnsHRWOMTn/GAyYgSWy9bmde85mrZ7ShqLhcbIbcu4PVJ3ZU9MBikePCSAVOoUTZE2gS40jogrEw==",
+      "integrity": "sha512-NTMdGhB80JYwqztebIOm1O6Yq1s2JPzK5dxFJDxh+A8Y4etgS4jFM5TUhW2m0bKCqwHdio6+143ngJ426fd++w==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1075,
-          "path": "notices/ui-notices/@dnd-kit/collision/0.5.3/LICENSE",
+          "path": "notices/ui-notices/@dnd-kit/collision/0.5.4/LICENSE",
           "sha256": "537607e3f1533ad2c5b12978967f5ab27f34ffb7e626e321017a7ccca6cc24ff"
         }
       ],
-      "url": "https://registry.npmjs.org/@dnd-kit/collision/-/collision-0.5.3.tgz",
-      "version": "0.5.3"
+      "url": "https://registry.npmjs.org/@dnd-kit/collision/-/collision-0.5.4.tgz",
+      "version": "0.5.4"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@dnd-kit/dom",
       "group": "ui",
-      "integrity": "sha512-JJe+Qu/JmofGzHes3np91sQYwp5spvLcknjRkq+VO59JTqSnQNPXlhHXavRXTwQFabaaRyRzXyH/faAvubCNGw==",
+      "integrity": "sha512-bfEh8xIj205oI3ZOvBw2/v4ufJOr77dFLI3GbDZ4ldJLPVefmxQnCy4jiNmzFJr6Q7rYy7eLdls5L6Aub6VKPg==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1075,
-          "path": "notices/ui-notices/@dnd-kit/dom/0.5.3/LICENSE",
+          "path": "notices/ui-notices/@dnd-kit/dom/0.5.4/LICENSE",
           "sha256": "537607e3f1533ad2c5b12978967f5ab27f34ffb7e626e321017a7ccca6cc24ff"
         }
       ],
-      "url": "https://registry.npmjs.org/@dnd-kit/dom/-/dom-0.5.3.tgz",
-      "version": "0.5.3"
+      "url": "https://registry.npmjs.org/@dnd-kit/dom/-/dom-0.5.4.tgz",
+      "version": "0.5.4"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@dnd-kit/geometry",
       "group": "ui",
-      "integrity": "sha512-U+zscNjoHfJ1xUV+XDGF89jPCoILLivWSb/U9mfM7h83f6o3X9AS9uIwG46bXUpCqPvlI/9JcOlyga5uvfyjgw==",
+      "integrity": "sha512-nGRKETydN5FdbgEDakMf0SpVf79bb5zECR/iLXd7D0D9kdJPs7rUe/XLqn6I8J1j3YneZkV2P9bhtQH6Ny+FZw==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1075,
-          "path": "notices/ui-notices/@dnd-kit/geometry/0.5.3/LICENSE",
+          "path": "notices/ui-notices/@dnd-kit/geometry/0.5.4/LICENSE",
           "sha256": "537607e3f1533ad2c5b12978967f5ab27f34ffb7e626e321017a7ccca6cc24ff"
         }
       ],
-      "url": "https://registry.npmjs.org/@dnd-kit/geometry/-/geometry-0.5.3.tgz",
-      "version": "0.5.3"
+      "url": "https://registry.npmjs.org/@dnd-kit/geometry/-/geometry-0.5.4.tgz",
+      "version": "0.5.4"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@dnd-kit/react",
       "group": "ui",
-      "integrity": "sha512-BGn6bakgcRSoKMRQP8cRIGu59e5lGC3/sL0zVWmDMo/9CMPSxgjCcQltDn5TDTwAARnEbuwNEksor4rLtH/yEg==",
+      "integrity": "sha512-0HtjmqZ7EHJTgO2658/+SXuaB+2eXHmD03g6MOcsSAEuXFpXfRD4kQRLcZDpd0b3bXYU2OZmuGCeeKglY95egg==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1075,
-          "path": "notices/ui-notices/@dnd-kit/react/0.5.3/LICENSE",
+          "path": "notices/ui-notices/@dnd-kit/react/0.5.4/LICENSE",
           "sha256": "537607e3f1533ad2c5b12978967f5ab27f34ffb7e626e321017a7ccca6cc24ff"
         }
       ],
-      "url": "https://registry.npmjs.org/@dnd-kit/react/-/react-0.5.3.tgz",
-      "version": "0.5.3"
+      "url": "https://registry.npmjs.org/@dnd-kit/react/-/react-0.5.4.tgz",
+      "version": "0.5.4"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@dnd-kit/state",
       "group": "ui",
-      "integrity": "sha512-NJTQkBglAT/SXLc+IOLiKwNvsTrWmPG5AO+7Gn0F0n8XyVaf4VCbTCuPuU48sDBfcpg23O0tfGkfZNiZbYTvMw==",
+      "integrity": "sha512-nf8A6NnJIj1rYnnpkkGIeRL2bZrXUE7qmqavUIjJekw7W2f1xc1ikKzzwppDD4CtEyPP76Z4RxEq9QgGfFMliA==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1075,
-          "path": "notices/ui-notices/@dnd-kit/state/0.5.3/LICENSE",
+          "path": "notices/ui-notices/@dnd-kit/state/0.5.4/LICENSE",
           "sha256": "537607e3f1533ad2c5b12978967f5ab27f34ffb7e626e321017a7ccca6cc24ff"
         }
       ],
-      "url": "https://registry.npmjs.org/@dnd-kit/state/-/state-0.5.3.tgz",
-      "version": "0.5.3"
+      "url": "https://registry.npmjs.org/@dnd-kit/state/-/state-0.5.4.tgz",
+      "version": "0.5.4"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -2469,18 +2469,18 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@preact/signals-core",
       "group": "ui",
-      "integrity": "sha512-vcRv7Ityz5JVmeiVqIluLFzT/PDS/AlhHUpw3/aUWqcVUs6bDGIPXE/6RSC4evBNWYvnniozg5Syfj33al3gkg==",
+      "integrity": "sha512-iYhZ8rLdxFjzrBhQol4fKeSgYUJzjVEqeYeIJdT6EbcFSOpbMtA6org/SdJ2mBxVqvRJVdRD67SH+kKGpNTlMg==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1086,
-          "path": "notices/ui-notices/@preact/signals-core/1.14.5/LICENSE",
+          "path": "notices/ui-notices/@preact/signals-core/1.15.0/LICENSE",
           "sha256": "a11fc89e4c6b118854c7a667734a0b2e6bf2af5e45c6686de31adbccc8f3ae8d"
         }
       ],
-      "url": "https://registry.npmjs.org/@preact/signals-core/-/signals-core-1.14.5.tgz",
-      "version": "1.14.5"
+      "url": "https://registry.npmjs.org/@preact/signals-core/-/signals-core-1.15.0.tgz",
+      "version": "1.15.0"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -3258,42 +3258,42 @@
     {
       "component": "vite",
       "group": "ui",
-      "integrity": "sha512-LzOn3h9rG/0vhLdXrV4yJ4QFA9eEoqCl+Yx+kGJd7aB9w6nfNgVHKSYwLPZUHrz4ZGa+t+kXjV9itvcHDLQouA==",
+      "integrity": "sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE.md",
-          "bytes": 98196,
-          "path": "notices/ui-build-helper-notices/vite/8.3.8/LICENSE.md",
-          "sha256": "a22152baa1aef74402443008e767e7c689a524c0909d19b0431d97f5ab066a13"
+          "bytes": 111361,
+          "path": "notices/ui-build-helper-notices/vite/8.4.2/LICENSE.md",
+          "sha256": "08e33b877348f46a921426e3defcc97d010e720a20e21ebf008ce5d655d1e7aa"
         }
       ],
       "scope": "Conservative notice for possible generated runtime helpers; build-only compiler dependencies not claimed to be shipped.",
-      "url": "https://registry.npmjs.org/vite/-/vite-8.3.8.tgz",
-      "version": "8.3.8"
+      "url": "https://registry.npmjs.org/vite/-/vite-8.4.2.tgz",
+      "version": "8.4.2"
     },
     {
       "component": "rolldown",
       "group": "ui",
-      "integrity": "sha512-C1uuT3UR60SShuCaPQFAAZyefJCWZlAKB02BV3BuPE2Rs4fevRQltEKoFO2tV5W9/eJhU5RieV6vJj3euulfNQ==",
+      "integrity": "sha512-Ta8smLdthVphb6Zmlyv4YisqDiIYDEbBq1YredOKKeZ2BiA20iQNdXH2Ox6k8y0g+sqH3JOu46rvnaU2MmO8nQ==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1302,
-          "path": "notices/ui-build-helper-notices/rolldown/1.2.18/LICENSE",
+          "path": "notices/ui-build-helper-notices/rolldown/1.4.0/LICENSE",
           "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
         },
         {
           "archive_path": "package/THIRD-PARTY-LICENSE",
-          "bytes": 2209,
-          "path": "notices/ui-build-helper-notices/rolldown/1.2.18/THIRD-PARTY-LICENSE",
-          "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c"
+          "bytes": 28720,
+          "path": "notices/ui-build-helper-notices/rolldown/1.4.0/THIRD-PARTY-LICENSE",
+          "sha256": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
         }
       ],
       "scope": "Conservative notice for possible generated runtime helpers; build-only compiler dependencies not claimed to be shipped.",
-      "url": "https://registry.npmjs.org/rolldown/-/rolldown-1.2.18.tgz",
-      "version": "1.2.18"
+      "url": "https://registry.npmjs.org/rolldown/-/rolldown-1.4.0.tgz",
+      "version": "1.4.0"
     },
     {
       "bytes": 45131814,
@@ -3456,7 +3456,7 @@
   },
   "bindings": {
     "runtime_lock_sha256": "f0c7f39ce2425231a85f45ced30fb8dd41dbe8ce6e38684875bdb0549c29d83b",
-    "ui_package_lock_sha256": "e7d1c792c7f70bdc75fa88af3d432d5ddcf8670b822e2ce483a9e3166cf43e8e"
+    "ui_package_lock_sha256": "9d23b407ddfc6a020e0ab523ff79c61275c01a1d52ca82421e99f614353379d0"
   },
   "covered_sources": [
     {
@@ -4150,46 +4150,46 @@
     },
     "ui_packages": [
       {
-        "integrity": "sha512-KZQ2vftkO9BHupVzlUqB5d7JETL7ITlvslx3hrj4aObwjliAzuzV/n5wCpQllNd0Hxvg7FaQtLekJ8dplqKwbA==",
+        "integrity": "sha512-5lrYqX/AI86jI2xoSdWET2fmGNkOpS7h59fRNSE8QxL4r1b0dFHkDpvgOZSY1hz66haBJHr/2QClWcGhdy8euA==",
         "license": "MIT",
         "name": "@dnd-kit/abstract",
-        "resolved": "https://registry.npmjs.org/@dnd-kit/abstract/-/abstract-0.5.3.tgz",
-        "version": "0.5.3"
+        "resolved": "https://registry.npmjs.org/@dnd-kit/abstract/-/abstract-0.5.4.tgz",
+        "version": "0.5.4"
       },
       {
-        "integrity": "sha512-DBo8czkI72xnsHRWOMTn/GAyYgSWy9bmde85mrZ7ShqLhcbIbcu4PVJ3ZU9MBikePCSAVOoUTZE2gS40jogrEw==",
+        "integrity": "sha512-NTMdGhB80JYwqztebIOm1O6Yq1s2JPzK5dxFJDxh+A8Y4etgS4jFM5TUhW2m0bKCqwHdio6+143ngJ426fd++w==",
         "license": "MIT",
         "name": "@dnd-kit/collision",
-        "resolved": "https://registry.npmjs.org/@dnd-kit/collision/-/collision-0.5.3.tgz",
-        "version": "0.5.3"
+        "resolved": "https://registry.npmjs.org/@dnd-kit/collision/-/collision-0.5.4.tgz",
+        "version": "0.5.4"
       },
       {
-        "integrity": "sha512-JJe+Qu/JmofGzHes3np91sQYwp5spvLcknjRkq+VO59JTqSnQNPXlhHXavRXTwQFabaaRyRzXyH/faAvubCNGw==",
+        "integrity": "sha512-bfEh8xIj205oI3ZOvBw2/v4ufJOr77dFLI3GbDZ4ldJLPVefmxQnCy4jiNmzFJr6Q7rYy7eLdls5L6Aub6VKPg==",
         "license": "MIT",
         "name": "@dnd-kit/dom",
-        "resolved": "https://registry.npmjs.org/@dnd-kit/dom/-/dom-0.5.3.tgz",
-        "version": "0.5.3"
+        "resolved": "https://registry.npmjs.org/@dnd-kit/dom/-/dom-0.5.4.tgz",
+        "version": "0.5.4"
       },
       {
-        "integrity": "sha512-U+zscNjoHfJ1xUV+XDGF89jPCoILLivWSb/U9mfM7h83f6o3X9AS9uIwG46bXUpCqPvlI/9JcOlyga5uvfyjgw==",
+        "integrity": "sha512-nGRKETydN5FdbgEDakMf0SpVf79bb5zECR/iLXd7D0D9kdJPs7rUe/XLqn6I8J1j3YneZkV2P9bhtQH6Ny+FZw==",
         "license": "MIT",
         "name": "@dnd-kit/geometry",
-        "resolved": "https://registry.npmjs.org/@dnd-kit/geometry/-/geometry-0.5.3.tgz",
-        "version": "0.5.3"
+        "resolved": "https://registry.npmjs.org/@dnd-kit/geometry/-/geometry-0.5.4.tgz",
+        "version": "0.5.4"
       },
       {
-        "integrity": "sha512-BGn6bakgcRSoKMRQP8cRIGu59e5lGC3/sL0zVWmDMo/9CMPSxgjCcQltDn5TDTwAARnEbuwNEksor4rLtH/yEg==",
+        "integrity": "sha512-0HtjmqZ7EHJTgO2658/+SXuaB+2eXHmD03g6MOcsSAEuXFpXfRD4kQRLcZDpd0b3bXYU2OZmuGCeeKglY95egg==",
         "license": "MIT",
         "name": "@dnd-kit/react",
-        "resolved": "https://registry.npmjs.org/@dnd-kit/react/-/react-0.5.3.tgz",
-        "version": "0.5.3"
+        "resolved": "https://registry.npmjs.org/@dnd-kit/react/-/react-0.5.4.tgz",
+        "version": "0.5.4"
       },
       {
-        "integrity": "sha512-NJTQkBglAT/SXLc+IOLiKwNvsTrWmPG5AO+7Gn0F0n8XyVaf4VCbTCuPuU48sDBfcpg23O0tfGkfZNiZbYTvMw==",
+        "integrity": "sha512-nf8A6NnJIj1rYnnpkkGIeRL2bZrXUE7qmqavUIjJekw7W2f1xc1ikKzzwppDD4CtEyPP76Z4RxEq9QgGfFMliA==",
         "license": "MIT",
         "name": "@dnd-kit/state",
-        "resolved": "https://registry.npmjs.org/@dnd-kit/state/-/state-0.5.3.tgz",
-        "version": "0.5.3"
+        "resolved": "https://registry.npmjs.org/@dnd-kit/state/-/state-0.5.4.tgz",
+        "version": "0.5.4"
       },
       {
         "integrity": "sha512-0CIZ5itps/8x7BG8dEIhs53BvCUH2PCoogtakwRTut+Arm58sJooJ0AuZhLw2HJYIR5cMLNPBSS728sPho2khQ==",
@@ -4227,11 +4227,11 @@
         "version": "1.8.1"
       },
       {
-        "integrity": "sha512-vcRv7Ityz5JVmeiVqIluLFzT/PDS/AlhHUpw3/aUWqcVUs6bDGIPXE/6RSC4evBNWYvnniozg5Syfj33al3gkg==",
+        "integrity": "sha512-iYhZ8rLdxFjzrBhQol4fKeSgYUJzjVEqeYeIJdT6EbcFSOpbMtA6org/SdJ2mBxVqvRJVdRD67SH+kKGpNTlMg==",
         "license": "MIT",
         "name": "@preact/signals-core",
-        "resolved": "https://registry.npmjs.org/@preact/signals-core/-/signals-core-1.14.5.tgz",
-        "version": "1.14.5"
+        "resolved": "https://registry.npmjs.org/@preact/signals-core/-/signals-core-1.15.0.tgz",
+        "version": "1.15.0"
       },
       {
         "integrity": "sha512-KABY+VMIRPJL+Vyzv/335FEhXXD/xDv8BMb1kl48/aXJZMH0LtHCTx5ga5RnxaEP3nZHtmTLf1P9vanmFX46bw==",
@@ -4663,9 +4663,9 @@
       "basis": "Existing build-tool notice files retained conservatively for possible emitted runtime helpers; compiler dependencies not claimed to be shipped.",
       "kind": "assets",
       "paths": [
-        "notices/ui-build-helper-notices/rolldown/1.2.18/LICENSE",
-        "notices/ui-build-helper-notices/rolldown/1.2.18/THIRD-PARTY-LICENSE",
-        "notices/ui-build-helper-notices/vite/8.3.8/LICENSE.md"
+        "notices/ui-build-helper-notices/rolldown/1.4.0/LICENSE",
+        "notices/ui-build-helper-notices/rolldown/1.4.0/THIRD-PARTY-LICENSE",
+        "notices/ui-build-helper-notices/vite/8.4.2/LICENSE.md"
       ]
     },
     "existing-core-and-wheel-notices": {
@@ -5178,17 +5178,17 @@
       "basis": "Conservative58non-dev package-lock closure; no module-level tree shaking attribution.",
       "kind": "assets",
       "paths": [
-        "notices/ui-notices/@dnd-kit/abstract/0.5.3/LICENSE",
-        "notices/ui-notices/@dnd-kit/collision/0.5.3/LICENSE",
-        "notices/ui-notices/@dnd-kit/dom/0.5.3/LICENSE",
-        "notices/ui-notices/@dnd-kit/geometry/0.5.3/LICENSE",
-        "notices/ui-notices/@dnd-kit/react/0.5.3/LICENSE",
-        "notices/ui-notices/@dnd-kit/state/0.5.3/LICENSE",
+        "notices/ui-notices/@dnd-kit/abstract/0.5.4/LICENSE",
+        "notices/ui-notices/@dnd-kit/collision/0.5.4/LICENSE",
+        "notices/ui-notices/@dnd-kit/dom/0.5.4/LICENSE",
+        "notices/ui-notices/@dnd-kit/geometry/0.5.4/LICENSE",
+        "notices/ui-notices/@dnd-kit/react/0.5.4/LICENSE",
+        "notices/ui-notices/@dnd-kit/state/0.5.4/LICENSE",
         "notices/ui-notices/@floating-ui/core/1.8.0/LICENSE",
         "notices/ui-notices/@floating-ui/dom/1.8.0/LICENSE",
         "notices/ui-notices/@floating-ui/react-dom/2.1.9/LICENSE",
         "notices/ui-notices/@floating-ui/utils/0.2.12/LICENSE",
-        "notices/ui-notices/@preact/signals-core/1.14.5/LICENSE",
+        "notices/ui-notices/@preact/signals-core/1.15.0/LICENSE",
         "notices/ui-notices/@radix-ui/primitive/1.2.0/LICENSE",
         "notices/ui-notices/@radix-ui/react-arrow/1.1.17/LICENSE",
         "notices/ui-notices/@radix-ui/react-collection/1.2.0/LICENSE",
