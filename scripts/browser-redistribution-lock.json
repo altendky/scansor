@@ -3258,42 +3258,42 @@
     {
       "component": "vite",
       "group": "ui",
-      "integrity": "sha512-LzOn3h9rG/0vhLdXrV4yJ4QFA9eEoqCl+Yx+kGJd7aB9w6nfNgVHKSYwLPZUHrz4ZGa+t+kXjV9itvcHDLQouA==",
+      "integrity": "sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE.md",
-          "bytes": 98196,
-          "path": "notices/ui-build-helper-notices/vite/8.3.8/LICENSE.md",
-          "sha256": "a22152baa1aef74402443008e767e7c689a524c0909d19b0431d97f5ab066a13"
+          "bytes": 111361,
+          "path": "notices/ui-build-helper-notices/vite/8.4.2/LICENSE.md",
+          "sha256": "08e33b877348f46a921426e3defcc97d010e720a20e21ebf008ce5d655d1e7aa"
         }
       ],
       "scope": "Conservative notice for possible generated runtime helpers; build-only compiler dependencies not claimed to be shipped.",
-      "url": "https://registry.npmjs.org/vite/-/vite-8.3.8.tgz",
-      "version": "8.3.8"
+      "url": "https://registry.npmjs.org/vite/-/vite-8.4.2.tgz",
+      "version": "8.4.2"
     },
     {
       "component": "rolldown",
       "group": "ui",
-      "integrity": "sha512-C1uuT3UR60SShuCaPQFAAZyefJCWZlAKB02BV3BuPE2Rs4fevRQltEKoFO2tV5W9/eJhU5RieV6vJj3euulfNQ==",
+      "integrity": "sha512-Ta8smLdthVphb6Zmlyv4YisqDiIYDEbBq1YredOKKeZ2BiA20iQNdXH2Ox6k8y0g+sqH3JOu46rvnaU2MmO8nQ==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1302,
-          "path": "notices/ui-build-helper-notices/rolldown/1.2.18/LICENSE",
+          "path": "notices/ui-build-helper-notices/rolldown/1.4.0/LICENSE",
           "sha256": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
         },
         {
           "archive_path": "package/THIRD-PARTY-LICENSE",
-          "bytes": 2209,
-          "path": "notices/ui-build-helper-notices/rolldown/1.2.18/THIRD-PARTY-LICENSE",
-          "sha256": "a877291d800ed43692f3f9ae09d8e01cc6f7293ad39d43896059c188ffbb8b7c"
+          "bytes": 28720,
+          "path": "notices/ui-build-helper-notices/rolldown/1.4.0/THIRD-PARTY-LICENSE",
+          "sha256": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
         }
       ],
       "scope": "Conservative notice for possible generated runtime helpers; build-only compiler dependencies not claimed to be shipped.",
-      "url": "https://registry.npmjs.org/rolldown/-/rolldown-1.2.18.tgz",
-      "version": "1.2.18"
+      "url": "https://registry.npmjs.org/rolldown/-/rolldown-1.4.0.tgz",
+      "version": "1.4.0"
     },
     {
       "bytes": 45131814,
@@ -3456,7 +3456,7 @@
   },
   "bindings": {
     "runtime_lock_sha256": "f0c7f39ce2425231a85f45ced30fb8dd41dbe8ce6e38684875bdb0549c29d83b",
-    "ui_package_lock_sha256": "f9ac272ecd3a54c42792b1441c54575a1490277106c00cac70138f9af47844f5"
+    "ui_package_lock_sha256": "9d23b407ddfc6a020e0ab523ff79c61275c01a1d52ca82421e99f614353379d0"
   },
   "covered_sources": [
     {
@@ -4663,9 +4663,9 @@
       "basis": "Existing build-tool notice files retained conservatively for possible emitted runtime helpers; compiler dependencies not claimed to be shipped.",
       "kind": "assets",
       "paths": [
-        "notices/ui-build-helper-notices/rolldown/1.2.18/LICENSE",
-        "notices/ui-build-helper-notices/rolldown/1.2.18/THIRD-PARTY-LICENSE",
-        "notices/ui-build-helper-notices/vite/8.3.8/LICENSE.md"
+        "notices/ui-build-helper-notices/rolldown/1.4.0/LICENSE",
+        "notices/ui-build-helper-notices/rolldown/1.4.0/THIRD-PARTY-LICENSE",
+        "notices/ui-build-helper-notices/vite/8.4.2/LICENSE.md"
       ]
     },
     "existing-core-and-wheel-notices": {
