@@ -2588,18 +2588,18 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-dropdown-menu",
       "group": "ui",
-      "integrity": "sha512-xk5mIZsQS/pA6dDcI3DVLGpG0TsIll5+kEClUguESriYU3Gx01oLImX8kVTiERf0uPwZuEbFhkxlHyGs/LLlng==",
+      "integrity": "sha512-R9VvR3cR97TiUEKC5ejX5FWmxlTV7fTryUmEzWX7h6PypZL5logAua7vjL37KLBO1NDDuM+Lmkuzwd3X/Esiaw==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-dropdown-menu/2.2.4/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-dropdown-menu/2.3.0/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.2.4.tgz",
-      "version": "2.2.4"
+      "url": "https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.3.0.tgz",
+      "version": "2.3.0"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -2639,86 +2639,86 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-id",
       "group": "ui",
-      "integrity": "sha512-JUdaGKOeSt6TbL9rVYQbG4Dvfm84fmbUUS6caYo9D98TNXCNqc2bcpYjfp7NvVAE44cZVM4r/PiTV8cOqUOOOw==",
+      "integrity": "sha512-ICEg/x/GDpc8SP9eG2ToFr9Ah9FWP6hUUwdmFwV4Hal+ZThoC5jjfruWMt17T9RJXnRxDajoJKR+D+f/xplgkQ==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-id/1.1.6/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-id/1.1.7/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.6.tgz",
-      "version": "1.1.6"
+      "url": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.7.tgz",
+      "version": "1.1.7"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-menu",
       "group": "ui",
-      "integrity": "sha512-WD57+zEjNDHkwkb4IKHGUppV+itHbLkgumAT6cUsDYXGSAYjKouUph/Qa9z4UigXuDN2cwJFOrFUyvkmsjwXSg==",
+      "integrity": "sha512-UX20FB2zqFjN64qgR0oE63iKVX+StCe4tIUBauyxY12bLDwm5kEZaQb7nd3zUyMKEX0h9+iGAYvpugMcFj+mjw==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-menu/2.2.4/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-menu/2.3.0/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.2.4.tgz",
-      "version": "2.2.4"
+      "url": "https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.3.0.tgz",
+      "version": "2.3.0"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-popper",
       "group": "ui",
-      "integrity": "sha512-cI8RKE4rWhxpix1T9Tc6lIHoSi4kGkFsLCtSsEXm4sXZQ1de7q9MfpYEXYeGaZh6X2qImQva8pvK+YLyHD3Bag==",
+      "integrity": "sha512-g7isHJmSsBiN01oALl5zaimCHc8JzNEg3GYAa/n9XinNiIUziyYRHioyfJz8sQ2O75FEjNIy2SiiCeIGApm0/Q==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-popper/1.4.3/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-popper/1.5.0/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.4.3.tgz",
-      "version": "1.4.3"
+      "url": "https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.5.0.tgz",
+      "version": "1.5.0"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-portal",
       "group": "ui",
-      "integrity": "sha512-PB+XSGO/f6/Mcp4rNBLUVGwciOr7GsCyC3oM37Kdgd6dv1LmQLm4nk+HqkzaRCxF7oKMU0goyvVLF14TshnNcw==",
+      "integrity": "sha512-kxZK4ys/bExBSCoNJSLxlolgu6YS0HaOEBIy+maEeC2QsvBXqJvXgtUAnLrrmnt0nVaMFKsFcubhJ2bKQde9ww==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-portal/1.2.3/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-portal/1.3.0/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.2.3.tgz",
-      "version": "1.2.3"
+      "url": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.3.0.tgz",
+      "version": "1.3.0"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-presence",
       "group": "ui",
-      "integrity": "sha512-+a0yHItzfR+mFM/N1G1LYyEXajSVL2g7tRXkhsITErBOQlvy+ggor3bT7NEBywnXtPTI23ifPmrpvzavV2BAxg==",
+      "integrity": "sha512-RSfGIBZn67cpflBkXA+C9c2v33oXKtCx7++/IVlg5Z9TfaPF0bXQmll48cozWer9609ZtGSi/sRyoLR+fOfISQ==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-presence/1.1.13/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-presence/1.1.14/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.13.tgz",
-      "version": "1.1.13"
+      "url": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.14.tgz",
+      "version": "1.1.14"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -2741,18 +2741,18 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-roving-focus",
       "group": "ui",
-      "integrity": "sha512-cTpX2Jn+4yZGh6fzwkylUbufCDiGVYPbnyT/fF6EnK0+LAnJWgn+J1tzDSfi9jP9chqpmRmrpLVo1HbYiWV8Uw==",
+      "integrity": "sha512-WslVwOQxhs12Onj1/aWFkEJlShvkjsf3QsL29BaAUo+q0TzrVNqyGEmBqX4XqkqdorXXWpvZ78tnZ2BMp7YrIQ==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-roving-focus/1.2.4/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-roving-focus/1.2.5/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.2.4.tgz",
-      "version": "1.2.4"
+      "url": "https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.2.5.tgz",
+      "version": "1.2.5"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -2809,52 +2809,52 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-toggle-group",
       "group": "ui",
-      "integrity": "sha512-XLQEfgwxPhoeLJjkK+FK8bsKNgJdfX86yJ89xInXmhsZ/wNletGWl98qVTi2CkGFXfhvlpWR3OXF1GgKI5lZqA==",
+      "integrity": "sha512-DpvcRKsaqlH2xxTm3Chj+kJztUy7W9h+9+ZpMzfs42P2GoK1Q1M0YXgbOtqD2Lk81YiB0B8gUPWEYNRwE2rdrQ==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-toggle-group/1.2.4/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-toggle-group/1.2.5/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.2.4.tgz",
-      "version": "1.2.4"
+      "url": "https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.2.5.tgz",
+      "version": "1.2.5"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-toolbar",
       "group": "ui",
-      "integrity": "sha512-8VZKeifs459oo5E3HCeb4R/Fb/EqIEXw9ZyKjnGX0DADDflI3Sjm2IvxeWt2b7kk3Bgkwqq3x9AlLszD0VzzYA==",
+      "integrity": "sha512-VKK1yRbAXljLbV76FecC+fQ+dbk1UWfT4U5mdzW5nPsPrSzGfkmUI3GUkyvBHlRZTmP8KcgQUcA2GnuNvSHcIA==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-toolbar/1.2.4/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-toolbar/1.2.5/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-toolbar/-/react-toolbar-1.2.4.tgz",
-      "version": "1.2.4"
+      "url": "https://registry.npmjs.org/@radix-ui/react-toolbar/-/react-toolbar-1.2.5.tgz",
+      "version": "1.2.5"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-tooltip",
       "group": "ui",
-      "integrity": "sha512-GnfWp39eyaOShw1BqXFOmzu6fxslVewKYyBE8oklqI/5VUf6qiq2RQVw3m9JUMOf/pZRuG5JL8wwBotBf0JqYA==",
+      "integrity": "sha512-AdzDQqv5++QrujVYmjwcattgP20OjccRtUj4qDccyIbxue/86G6DsFWTv4W2pvAZmg8Mg9NgPj25SU7z+Yh17A==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-tooltip/1.4.4/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-tooltip/1.5.0/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.4.4.tgz",
-      "version": "1.4.4"
+      "url": "https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.5.0.tgz",
+      "version": "1.5.0"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -2945,18 +2945,18 @@
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
       "component": "@radix-ui/react-use-size",
       "group": "ui",
-      "integrity": "sha512-SVU8lpdEaNRFgItlPb+/jP5EJ9+bFGGlntsHEPipVa2eDWX2am1SFBBJz0gC6ICEApimGOwdgQAPNngPae9/KA==",
+      "integrity": "sha512-m2AI3hhM5egcAyoMFwkOGpgeUGzpdqbrNPo+dSIaY7sB2XL2UzVkkdGCiYMNmFduc1q2sotfZLxvz+b1QHLj0Q==",
       "license": "MIT",
       "members": [
         {
           "archive_path": "package/LICENSE",
           "bytes": 1063,
-          "path": "notices/ui-notices/@radix-ui/react-use-size/1.1.7/LICENSE",
+          "path": "notices/ui-notices/@radix-ui/react-use-size/1.1.8/LICENSE",
           "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138"
         }
       ],
-      "url": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.7.tgz",
-      "version": "1.1.7"
+      "url": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.8.tgz",
+      "version": "1.1.8"
     },
     {
       "alternative": "Use npm-ci installed package files with exact notice-file hash validation and locked package version/integrity provenance.",
@@ -3405,7 +3405,7 @@
   },
   "bindings": {
     "runtime_lock_sha256": "f0c7f39ce2425231a85f45ced30fb8dd41dbe8ce6e38684875bdb0549c29d83b",
-    "ui_package_lock_sha256": "74f4f93b551d848f475bf8c032f393f15eb8eaa4da701a8a8c7cc9f95aa647eb"
+    "ui_package_lock_sha256": "2d26c6b23a099eafbd8446912918ca6cbecd15ecaa0b1f6c464aef5f1636c576"
   },
   "covered_sources": [
     {
@@ -4225,11 +4225,11 @@
         "version": "1.2.4"
       },
       {
-        "integrity": "sha512-xk5mIZsQS/pA6dDcI3DVLGpG0TsIll5+kEClUguESriYU3Gx01oLImX8kVTiERf0uPwZuEbFhkxlHyGs/LLlng==",
+        "integrity": "sha512-R9VvR3cR97TiUEKC5ejX5FWmxlTV7fTryUmEzWX7h6PypZL5logAua7vjL37KLBO1NDDuM+Lmkuzwd3X/Esiaw==",
         "license": "MIT",
         "name": "@radix-ui/react-dropdown-menu",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.2.4.tgz",
-        "version": "2.2.4"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.3.0.tgz",
+        "version": "2.3.0"
       },
       {
         "integrity": "sha512-/OofybH0EeMGXMFMOF1dElj0SRIbCJjq54MsGXSAIjDjvUWoLbdlK6bCu4CtXeNlDvOgEoyfY13FskmyQBS3mQ==",
@@ -4246,39 +4246,39 @@
         "version": "1.3.4"
       },
       {
-        "integrity": "sha512-JUdaGKOeSt6TbL9rVYQbG4Dvfm84fmbUUS6caYo9D98TNXCNqc2bcpYjfp7NvVAE44cZVM4r/PiTV8cOqUOOOw==",
+        "integrity": "sha512-ICEg/x/GDpc8SP9eG2ToFr9Ah9FWP6hUUwdmFwV4Hal+ZThoC5jjfruWMt17T9RJXnRxDajoJKR+D+f/xplgkQ==",
         "license": "MIT",
         "name": "@radix-ui/react-id",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.6.tgz",
-        "version": "1.1.6"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-id/-/react-id-1.1.7.tgz",
+        "version": "1.1.7"
       },
       {
-        "integrity": "sha512-WD57+zEjNDHkwkb4IKHGUppV+itHbLkgumAT6cUsDYXGSAYjKouUph/Qa9z4UigXuDN2cwJFOrFUyvkmsjwXSg==",
+        "integrity": "sha512-UX20FB2zqFjN64qgR0oE63iKVX+StCe4tIUBauyxY12bLDwm5kEZaQb7nd3zUyMKEX0h9+iGAYvpugMcFj+mjw==",
         "license": "MIT",
         "name": "@radix-ui/react-menu",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.2.4.tgz",
-        "version": "2.2.4"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.3.0.tgz",
+        "version": "2.3.0"
       },
       {
-        "integrity": "sha512-cI8RKE4rWhxpix1T9Tc6lIHoSi4kGkFsLCtSsEXm4sXZQ1de7q9MfpYEXYeGaZh6X2qImQva8pvK+YLyHD3Bag==",
+        "integrity": "sha512-g7isHJmSsBiN01oALl5zaimCHc8JzNEg3GYAa/n9XinNiIUziyYRHioyfJz8sQ2O75FEjNIy2SiiCeIGApm0/Q==",
         "license": "MIT",
         "name": "@radix-ui/react-popper",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.4.3.tgz",
-        "version": "1.4.3"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.5.0.tgz",
+        "version": "1.5.0"
       },
       {
-        "integrity": "sha512-PB+XSGO/f6/Mcp4rNBLUVGwciOr7GsCyC3oM37Kdgd6dv1LmQLm4nk+HqkzaRCxF7oKMU0goyvVLF14TshnNcw==",
+        "integrity": "sha512-kxZK4ys/bExBSCoNJSLxlolgu6YS0HaOEBIy+maEeC2QsvBXqJvXgtUAnLrrmnt0nVaMFKsFcubhJ2bKQde9ww==",
         "license": "MIT",
         "name": "@radix-ui/react-portal",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.2.3.tgz",
-        "version": "1.2.3"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-portal/-/react-portal-1.3.0.tgz",
+        "version": "1.3.0"
       },
       {
-        "integrity": "sha512-+a0yHItzfR+mFM/N1G1LYyEXajSVL2g7tRXkhsITErBOQlvy+ggor3bT7NEBywnXtPTI23ifPmrpvzavV2BAxg==",
+        "integrity": "sha512-RSfGIBZn67cpflBkXA+C9c2v33oXKtCx7++/IVlg5Z9TfaPF0bXQmll48cozWer9609ZtGSi/sRyoLR+fOfISQ==",
         "license": "MIT",
         "name": "@radix-ui/react-presence",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.13.tgz",
-        "version": "1.1.13"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-presence/-/react-presence-1.1.14.tgz",
+        "version": "1.1.14"
       },
       {
         "integrity": "sha512-ZjzQ6DzzYzcdRDYq9IuA5sjee7PN+a0/WvFzfTuhrWk8KVSZzheX+9FKi5gytinF0WDf72LLP5xlyDg6dlduIg==",
@@ -4288,11 +4288,11 @@
         "version": "2.2.3"
       },
       {
-        "integrity": "sha512-cTpX2Jn+4yZGh6fzwkylUbufCDiGVYPbnyT/fF6EnK0+LAnJWgn+J1tzDSfi9jP9chqpmRmrpLVo1HbYiWV8Uw==",
+        "integrity": "sha512-WslVwOQxhs12Onj1/aWFkEJlShvkjsf3QsL29BaAUo+q0TzrVNqyGEmBqX4XqkqdorXXWpvZ78tnZ2BMp7YrIQ==",
         "license": "MIT",
         "name": "@radix-ui/react-roving-focus",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.2.4.tgz",
-        "version": "1.2.4"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.2.5.tgz",
+        "version": "1.2.5"
       },
       {
         "integrity": "sha512-Q3eS/4ysqeuegMTh44OAOVuRds/NEBkKwUrUnOGsjmaqsvUeOpUcUziZGLuj99MMkejOUlNqIqj0bEdLQiDVZw==",
@@ -4316,25 +4316,25 @@
         "version": "1.2.4"
       },
       {
-        "integrity": "sha512-XLQEfgwxPhoeLJjkK+FK8bsKNgJdfX86yJ89xInXmhsZ/wNletGWl98qVTi2CkGFXfhvlpWR3OXF1GgKI5lZqA==",
+        "integrity": "sha512-DpvcRKsaqlH2xxTm3Chj+kJztUy7W9h+9+ZpMzfs42P2GoK1Q1M0YXgbOtqD2Lk81YiB0B8gUPWEYNRwE2rdrQ==",
         "license": "MIT",
         "name": "@radix-ui/react-toggle-group",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.2.4.tgz",
-        "version": "1.2.4"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.2.5.tgz",
+        "version": "1.2.5"
       },
       {
-        "integrity": "sha512-8VZKeifs459oo5E3HCeb4R/Fb/EqIEXw9ZyKjnGX0DADDflI3Sjm2IvxeWt2b7kk3Bgkwqq3x9AlLszD0VzzYA==",
+        "integrity": "sha512-VKK1yRbAXljLbV76FecC+fQ+dbk1UWfT4U5mdzW5nPsPrSzGfkmUI3GUkyvBHlRZTmP8KcgQUcA2GnuNvSHcIA==",
         "license": "MIT",
         "name": "@radix-ui/react-toolbar",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-toolbar/-/react-toolbar-1.2.4.tgz",
-        "version": "1.2.4"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-toolbar/-/react-toolbar-1.2.5.tgz",
+        "version": "1.2.5"
       },
       {
-        "integrity": "sha512-GnfWp39eyaOShw1BqXFOmzu6fxslVewKYyBE8oklqI/5VUf6qiq2RQVw3m9JUMOf/pZRuG5JL8wwBotBf0JqYA==",
+        "integrity": "sha512-AdzDQqv5++QrujVYmjwcattgP20OjccRtUj4qDccyIbxue/86G6DsFWTv4W2pvAZmg8Mg9NgPj25SU7z+Yh17A==",
         "license": "MIT",
         "name": "@radix-ui/react-tooltip",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.4.4.tgz",
-        "version": "1.4.4"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.5.0.tgz",
+        "version": "1.5.0"
       },
       {
         "integrity": "sha512-wu6l4yZ2EFm4UVmBs0yD2yYsvT1n/cOV2t3RBO72qO76DsQOJFobsAGA1yocMN4dYPTvm6Qr6FR2aiu+uxl4Tg==",
@@ -4372,11 +4372,11 @@
         "version": "1.1.6"
       },
       {
-        "integrity": "sha512-SVU8lpdEaNRFgItlPb+/jP5EJ9+bFGGlntsHEPipVa2eDWX2am1SFBBJz0gC6ICEApimGOwdgQAPNngPae9/KA==",
+        "integrity": "sha512-m2AI3hhM5egcAyoMFwkOGpgeUGzpdqbrNPo+dSIaY7sB2XL2UzVkkdGCiYMNmFduc1q2sotfZLxvz+b1QHLj0Q==",
         "license": "MIT",
         "name": "@radix-ui/react-use-size",
-        "resolved": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.7.tgz",
-        "version": "1.1.7"
+        "resolved": "https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.8.tgz",
+        "version": "1.1.8"
       },
       {
         "integrity": "sha512-PHKm/BT45rQgY9w0uCYXO9uny09+ofowxhBUU1h4Kj6IcGfqXH/0Ppb4dVdOvzmJe5Gl7NzrofAsEzaHJVIDhg==",
@@ -5123,28 +5123,28 @@
         "notices/ui-notices/@radix-ui/react-context/1.3.2/LICENSE",
         "notices/ui-notices/@radix-ui/react-direction/1.2.2/LICENSE",
         "notices/ui-notices/@radix-ui/react-dismissable-layer/1.2.4/LICENSE",
-        "notices/ui-notices/@radix-ui/react-dropdown-menu/2.2.4/LICENSE",
+        "notices/ui-notices/@radix-ui/react-dropdown-menu/2.3.0/LICENSE",
         "notices/ui-notices/@radix-ui/react-focus-guards/1.2.2/LICENSE",
         "notices/ui-notices/@radix-ui/react-focus-scope/1.3.4/LICENSE",
-        "notices/ui-notices/@radix-ui/react-id/1.1.6/LICENSE",
-        "notices/ui-notices/@radix-ui/react-menu/2.2.4/LICENSE",
-        "notices/ui-notices/@radix-ui/react-popper/1.4.3/LICENSE",
-        "notices/ui-notices/@radix-ui/react-portal/1.2.3/LICENSE",
-        "notices/ui-notices/@radix-ui/react-presence/1.1.13/LICENSE",
+        "notices/ui-notices/@radix-ui/react-id/1.1.7/LICENSE",
+        "notices/ui-notices/@radix-ui/react-menu/2.3.0/LICENSE",
+        "notices/ui-notices/@radix-ui/react-popper/1.5.0/LICENSE",
+        "notices/ui-notices/@radix-ui/react-portal/1.3.0/LICENSE",
+        "notices/ui-notices/@radix-ui/react-presence/1.1.14/LICENSE",
         "notices/ui-notices/@radix-ui/react-primitive/2.2.3/LICENSE",
-        "notices/ui-notices/@radix-ui/react-roving-focus/1.2.4/LICENSE",
+        "notices/ui-notices/@radix-ui/react-roving-focus/1.2.5/LICENSE",
         "notices/ui-notices/@radix-ui/react-separator/1.2.3/LICENSE",
         "notices/ui-notices/@radix-ui/react-slot/1.5.3/LICENSE",
-        "notices/ui-notices/@radix-ui/react-toggle-group/1.2.4/LICENSE",
+        "notices/ui-notices/@radix-ui/react-toggle-group/1.2.5/LICENSE",
         "notices/ui-notices/@radix-ui/react-toggle/1.2.4/LICENSE",
-        "notices/ui-notices/@radix-ui/react-toolbar/1.2.4/LICENSE",
-        "notices/ui-notices/@radix-ui/react-tooltip/1.4.4/LICENSE",
+        "notices/ui-notices/@radix-ui/react-toolbar/1.2.5/LICENSE",
+        "notices/ui-notices/@radix-ui/react-tooltip/1.5.0/LICENSE",
         "notices/ui-notices/@radix-ui/react-use-callback-ref/1.1.7/LICENSE",
         "notices/ui-notices/@radix-ui/react-use-controllable-state/1.3.3/LICENSE",
         "notices/ui-notices/@radix-ui/react-use-effect-event/0.0.7/LICENSE",
         "notices/ui-notices/@radix-ui/react-use-is-hydrated/0.1.5/LICENSE",
         "notices/ui-notices/@radix-ui/react-use-layout-effect/1.1.6/LICENSE",
-        "notices/ui-notices/@radix-ui/react-use-size/1.1.7/LICENSE",
+        "notices/ui-notices/@radix-ui/react-use-size/1.1.8/LICENSE",
         "notices/ui-notices/@radix-ui/react-visually-hidden/1.2.16/LICENSE",
         "notices/ui-notices/@radix-ui/utils/0.0.5/LICENSE",
         "notices/ui-notices/detect-node-es/1.1.0/LICENSE",
