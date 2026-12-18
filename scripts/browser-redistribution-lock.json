@@ -3405,7 +3405,7 @@
   },
   "bindings": {
     "runtime_lock_sha256": "f0c7f39ce2425231a85f45ced30fb8dd41dbe8ce6e38684875bdb0549c29d83b",
-    "ui_package_lock_sha256": "2d26c6b23a099eafbd8446912918ca6cbecd15ecaa0b1f6c464aef5f1636c576"
+    "ui_package_lock_sha256": "6002884849745ec16b7b39a404c4702d16e6b879b0fca627470a85df8cfb65dc"
   },
   "covered_sources": [
     {
