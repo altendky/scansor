@@ -21,6 +21,7 @@ repos:
     rev: v0.25.0
     hooks:
       - id: markdownlint-cli2
+        language_version: "24.21.0"
 
   - repo: https://github.com/rhysd/actionlint
     rev: v1.7.12
